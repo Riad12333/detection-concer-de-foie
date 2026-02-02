@@ -1,0 +1,15 @@
+monai[all]
+torch
+torchvision
+torchaudio
+gradio
+wandb
+nibabel
+itk
+itk-io
+numpy
+matplotlib
+scikit-learn
+simpleitk
+tqdm
+jupyter
